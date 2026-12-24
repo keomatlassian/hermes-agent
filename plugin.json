@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "atlassian-rovo",
+  "version": "0.1.0",
+  "description": "Search Jira and Confluence, read linked work and make approved updates through Atlassian Rovo MCP.",
+  "author": {
+    "name": "Atlassian",
+    "url": "https://www.atlassian.com"
+  },
+  "keywords": ["atlassian", "jira", "confluence", "rovo", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "rovo": { "trust": "untrusted" }
+      }
+    }
+  }
+}
