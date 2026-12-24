@@ -1,0 +1,30 @@
+name: atlassian-rovo
+title: Atlassian Rovo
+repo: https://github.com/atlassian/hermes-atlassian-rovo
+sha: 7210a4d5f71a407ef74b90320a9c9a7bdb21b9e8
+description: >-
+  Search Jira and Confluence, read linked work and make approved updates through
+  Atlassian Rovo MCP. Includes a Jira and Confluence skill. After enabling, run
+  `hermes mcp login rovo` to sign in with OAuth.
+  Disclosure — Hermes sends tool arguments to https://mcp.atlassian.com/v2/mcp
+  over Streamable HTTP and stores OAuth credentials in the active profile.
+  Results can include private content sent to your model provider. The hosted
+  tools can change independently of this pin and may access other Atlassian
+  apps, write or delete data and consume Rovo credits, subject to your grant
+  and permissions. With approvals enabled, Hermes asks before calls including
+  reads. Session or permanent approval covers other arguments to the same tool.
+  No local executables, background services or plugin telemetry.
+maintainer: Atlassian
+tier: community
+category: tools
+requires_hermes: ">=1.0.6"
+version: "0.1.0"
+docs_url: https://github.com/atlassian/hermes-atlassian-rovo/blob/7210a4d5f71a407ef74b90320a9c9a7bdb21b9e8/README.md
+known_issues:
+  - "An existing mcp_servers.rovo in config.yaml takes precedence over the plugin server."
+  - "The plugin server can be absent from hermes mcp list, get and test. Use hermes mcp login rovo, then ask Rovo to list your accessible sites in a new session."
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
